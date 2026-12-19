@@ -8,7 +8,9 @@ const PUBLIC_DIR = path.join(__dirname, 'public');
 const ASSETS_DIR = path.join(__dirname, 'assets');
 const README_PATH = path.join(__dirname, 'README.md');
 const PORT = Number(process.env.PORT) || 3000;
-const HOST = '0.0.0.0';
+// Loopback only by default. Set HOST=0.0.0.0 explicitly for container hosting.
+const HOST = process.env.HOST || '127.0.0.1';
+const ALLOW_README_WRITE = process.env.ALLOW_README_WRITE === 'true';
 const MAX_BODY_BYTES = 150 * 1024;
 
 const MIME_TYPES = {
@@ -117,6 +119,10 @@ const server = http.createServer(async (req, res) => {
     }
 
     if (pathname === '/api/readme' && req.method === 'POST') {
+      if (!ALLOW_README_WRITE) {
+        sendJson(res, 403, { error: 'README writing is disabled. Start the server with ALLOW_README_WRITE=true.' });
+        return;
+      }
       const body = await readJsonBody(req);
       if (typeof body.content !== 'string' || body.content.trim().length === 0) {
         sendJson(res, 400, { error: 'README content must be a non-empty string.' });

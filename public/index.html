@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Georgi Stefanov — GitHub Profile Studio</title>
+    <meta
+      name="description"
+      content="Smooth 2010 Sony VAIO and Frutiger Aero inspired GitHub profile README studio featuring blurred Alpine Edelweiss artwork, real Credly badges, and project previews."
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body data-theme="vaio">
+    <div class="vaio-backdrop" aria-hidden="true"></div>
+    <div class="vaio-tint" aria-hidden="true"></div>
+    <canvas id="xmbWaves" aria-hidden="true"></canvas>
+
+    <div class="app-layer">
+      <header class="topbar">
+        <div class="container topbar-inner">
+          <a href="#top" class="brand">Georgi Stefanov</a>
+
+          <nav class="topnav" aria-label="Primary">
+            <a href="#xmb">Explorer</a>
+            <a href="#badges">Badges</a>
+            <a href="#projects">Projects</a>
+            <a href="#stack">Stack</a>
+            <a href="#markdown">README</a>
+          </nav>
+
+          <button type="button" id="headerCopyBtn" class="btn btn-primary">Copy README</button>
+        </div>
+      </header>
+
+      <main id="top">
+        <div class="container">
+          <!-- Hero Banner -->
+          <section class="glass-panel hero-stage" aria-label="Profile Banner">
+            <div class="hero-banner-wrap">
+              <img
+                src="/assets/vaio-hero-final.jpg"
+                alt="Georgi Stefanov — Backend Developer and DevOps Engineer"
+                class="banner-img"
+              />
+            </div>
+            <div class="hero-toolbar">
+              <div class="hero-toolbar-actions">
+                <a
+                  href="https://www.credly.com/users/georgi-stefanov.5a762954/badges/credly"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-glass"
+                >
+                  Verified Credentials
+                </a>
+                <a
+                  href="https://github.com/Gurmeta?tab=repositories"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-glass"
+                >
+                  Repositories
+                </a>
+                <span id="headerCopyStatus" class="feedback-text" role="status" aria-live="polite"></span>
+              </div>
+
+              <div class="segmented" role="group" aria-label="Surface atmosphere">
+                <button type="button" class="seg-btn active" data-theme-btn="vaio">VAIO Silver</button>
+                <button type="button" class="seg-btn" data-theme-btn="pearl">Soft Pearl</button>
+                <button type="button" class="seg-btn" data-theme-btn="glacier">Glacier Blue</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- Interactive Sony VAIO / XMB Explorer -->
+          <section id="xmb" class="xmb-section">
+            <div class="glass-panel xmb-stage">
+              <div class="xmb-header-row">
+                <h2>Profile Explorer</h2>
+                <span class="xmb-hint">Click icons or press Arrow Keys (&larr; &rarr; &uarr; &darr;)</span>
+              </div>
+
+              <div class="xmb-rail-wrap">
+                <div class="xmb-rail" id="xmbRail" role="tablist" aria-label="Profile categories"></div>
+              </div>
+
+              <div class="xmb-body">
+                <div class="xmb-sublist" id="xmbSublist" role="listbox" aria-label="Category items"></div>
+                <div class="xmb-detail" id="xmbDetail"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Real Certification Badges Gallery -->
+          <section id="badges" class="section">
+            <div class="section-head">
+              <div>
+                <h2>Certifications &amp; Badges</h2>
+                <p>Official Credly badge artwork linked directly to verification records.</p>
+              </div>
+              <div class="segmented" id="certFilters" role="tablist" aria-label="Filter badges"></div>
+            </div>
+
+            <div class="badges-grid" id="badgesGrid"></div>
+          </section>
+
+          <!-- Visual Projects Gallery -->
+          <section id="projects" class="section">
+            <div class="section-head">
+              <div>
+                <h2>Selected Projects</h2>
+                <p id="projectCounter">7 of 7 public projects included in README.md.</p>
+              </div>
+              <div class="segmented" id="projectFilters" role="tablist" aria-label="Filter projects"></div>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid"></div>
+          </section>
+
+          <!-- Engineering Stack -->
+          <section id="stack" class="section">
+            <div class="section-head">
+              <div>
+                <h2>Engineering Stack</h2>
+                <p>Backend services, cloud infrastructure, automation, and web tooling.</p>
+              </div>
+            </div>
+            <div class="glass-panel">
+              <div class="stack-panel-body">
+                <img
+                  src="/assets/vaio-stack-final.jpg"
+                  alt="Core Engineering Stack"
+                  class="stack-img"
+                />
+              </div>
+            </div>
+          </section>
+
+          <!-- Interactive README.md Customizer & Output -->
+          <section id="markdown" class="section">
+            <div class="section-head">
+              <div>
+                <h2>Generated README.md</h2>
+                <p>Completely self-contained for GitHub — no personal data, no work history, no website link.</p>
+              </div>
+              <span id="mdFeedback" class="feedback-text" role="status" aria-live="polite"></span>
+            </div>
+
+            <div class="glass-panel">
+              <div class="glass-bar">
+                <span class="mono" id="mdStats">README.md</span>
+                <div class="segmented" role="group" aria-label="README density mode">
+                  <button type="button" class="seg-btn" data-mode="compact">Compact</button>
+                  <button type="button" class="seg-btn active" data-mode="balanced">Balanced</button>
+                  <button type="button" class="seg-btn" data-mode="detailed">Detailed</button>
+                </div>
+              </div>
+
+              <div class="customizer-row">
+                <div class="section-toggles" id="sectionToggles"></div>
+                <div class="md-actions">
+                  <button type="button" id="resetBtn" class="btn btn-quiet">Reset</button>
+                  <button type="button" id="copyMdBtn" class="btn btn-glass">Copy</button>
+                  <button type="button" id="downloadMdBtn" class="btn btn-glass">Download</button>
+                  <button type="button" id="saveMdBtn" class="btn btn-primary">Save to Repo</button>
+                </div>
+              </div>
+
+              <pre class="md-code" id="mdOutput"></pre>
+            </div>
+          </section>
+
+          <!-- Footer -->
+          <footer class="site-footer">
+            <img src="/assets/vaio-footer-final.jpg" alt="Georgi Stefanov — github.com/Gurmeta" class="footer-img" />
+            <div class="footer-meta">
+              <span>github.com/Gurmeta</span>
+              <div>
+                <a href="https://www.credly.com/users/georgi-stefanov.5a762954/badges/credly" target="_blank" rel="noopener noreferrer">Credly</a>
+                &nbsp;&middot;&nbsp;
+                <a href="https://github.com/Gurmeta?tab=repositories" target="_blank" rel="noopener noreferrer">Repositories</a>
+              </div>
+            </div>
+          </footer>
+        </div>
+      </main>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div class="modal-backdrop" id="lightboxModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-card">
+        <div class="modal-head">
+          <h3 id="modalTitle">Preview</h3>
+          <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+        </div>
+        <div class="modal-media" id="modalMedia"></div>
+        <div class="modal-body">
+          <p id="modalKicker" style="font-size: 0.78rem; color: #1f6096; font-weight: 600;"></p>
+          <p id="modalDesc"></p>
+          <p id="modalExtra" style="font-size: 0.78rem; color: #526f8a; margin: 0;"></p>
+        </div>
+        <div class="modal-foot" id="modalFoot"></div>
+      </div>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

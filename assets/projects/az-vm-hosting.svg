@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="AZ VM Provisioning and AKS Hosting preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f7fb"/>
+      <stop offset="52%" stop-color="#d6e6f3"/>
+      <stop offset="100%" stop-color="#b5cfe6"/>
+    </linearGradient>
+    <linearGradient id="node" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ebf4fc" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <path d="M-20,310 C250,190 520,380 820,210 L820,460 L-20,460 Z" fill="#ffffff" fill-opacity="0.38"/>
+  <path d="M-20,298 C250,178 520,368 820,198" fill="none" stroke="#ffffff" stroke-opacity="0.82" stroke-width="1.5"/>
+
+  <g stroke="#5e93c2" stroke-opacity="0.7" stroke-width="1.8" fill="none">
+    <path d="M244 236 L316 164"/>
+    <path d="M244 236 L316 308"/>
+    <path d="M510 164 L574 236"/>
+    <path d="M510 308 L574 236"/>
+  </g>
+
+  <g font-family="Noto Sans, DejaVu Sans, sans-serif">
+    <text x="400" y="54" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" letter-spacing="1.8" fill="#236196">TERRAFORM  ·  MICROSOFT AZURE</text>
+    <text x="400" y="84" text-anchor="middle" font-size="22" font-weight="700" fill="#132a40">Cloud Infrastructure Topology</text>
+
+    <g transform="translate(66, 188)">
+      <rect width="178" height="96" rx="14" fill="url(#node)" stroke="#ffffff" stroke-width="1.6"/>
+      <rect x="0.5" y="0.5" width="177" height="95" rx="14" fill="none" stroke="#bfd3e6"/>
+      <text x="89" y="44" text-anchor="middle" font-size="15.5" font-weight="700" fill="#154776">App Gateway</text>
+      <text x="89" y="67" text-anchor="middle" font-size="12.5" fill="#46627c">Optional Ingress</text>
+    </g>
+
+    <g transform="translate(316, 114)">
+      <rect width="194" height="98" rx="14" fill="url(#node)" stroke="#ffffff" stroke-width="1.6"/>
+      <rect x="0.5" y="0.5" width="193" height="97" rx="14" fill="none" stroke="#bfd3e6"/>
+      <text x="97" y="45" text-anchor="middle" font-size="16" font-weight="700" fill="#154776">AKS Cluster</text>
+      <text x="97" y="68" text-anchor="middle" font-size="12.5" fill="#46627c">Azure CNI + Calico</text>
+    </g>
+
+    <g transform="translate(316, 260)">
+      <rect width="194" height="98" rx="14" fill="url(#node)" stroke="#ffffff" stroke-width="1.6"/>
+      <rect x="0.5" y="0.5" width="193" height="97" rx="14" fill="none" stroke="#bfd3e6"/>
+      <text x="97" y="45" text-anchor="middle" font-size="16" font-weight="700" fill="#154776">Ubuntu VM</text>
+      <text x="97" y="68" text-anchor="middle" font-size="12.5" fill="#46627c">Hardened · Apache</text>
+    </g>
+
+    <g transform="translate(574, 188)">
+      <rect width="160" height="96" rx="14" fill="url(#node)" stroke="#ffffff" stroke-width="1.6"/>
+      <rect x="0.5" y="0.5" width="159" height="95" rx="14" fill="none" stroke="#bfd3e6"/>
+      <text x="80" y="44" text-anchor="middle" font-size="15.5" font-weight="700" fill="#154776">Hosted Site</text>
+      <text x="80" y="67" text-anchor="middle" font-size="12.5" fill="#46627c">HCL Modules</text>
+    </g>
+  </g>
+</svg>

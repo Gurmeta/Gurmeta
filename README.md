@@ -3,8 +3,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/georgi-stefanov-70b931217"><strong>LinkedIn</strong></a>
-  &nbsp;&nbsp;&middot;&nbsp;&nbsp;
   <a href="https://www.credly.com/users/georgi-stefanov.5a762954/badges/credly"><strong>Verified Credentials</strong></a>
   &nbsp;&nbsp;&middot;&nbsp;&nbsp;
   <a href="https://github.com/Gurmeta?tab=repositories"><strong>Repositories</strong></a>

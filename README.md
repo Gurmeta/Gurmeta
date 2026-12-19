@@ -1,8 +1,10 @@
 <p align="center">
-  <img src="./assets/vaio-hero-final.jpg" alt="Georgi Stefanov — Backend Developer and DevOps Engineer" width="100%" />
+  <img src="./assets/vaio-hero-final.jpg" alt="Georgi Stefanov — Platform and Backend Engineer" width="100%" />
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/georgi-stefanov-70b931217"><strong>LinkedIn</strong></a>
+  &nbsp;&nbsp;&middot;&nbsp;&nbsp;
   <a href="https://www.credly.com/users/georgi-stefanov.5a762954/badges/credly"><strong>Verified Credentials</strong></a>
   &nbsp;&nbsp;&middot;&nbsp;&nbsp;
   <a href="https://github.com/Gurmeta?tab=repositories"><strong>Repositories</strong></a>
@@ -13,9 +15,98 @@
 </p>
 
 <p align="center">
-  Backend Developer &amp; DevOps Engineer focused on <strong>.NET</strong>, <strong>Java Spring Boot</strong>, <strong>Python</strong>, <strong>Terraform</strong>, <strong>Kubernetes</strong>, <strong>GCP</strong>, and <strong>Azure</strong>.<br />
+  Platform &amp; Backend Engineer focused on <strong>.NET</strong>, <strong>Java Spring Boot</strong>, <strong>Python</strong>, <strong>Terraform</strong>, <strong>Kubernetes</strong>, <strong>GCP</strong>, and <strong>Azure</strong>.<br />
   Alongside infrastructure and APIs, I build clean multilingual web applications with React, TypeScript, and GitHub Actions.
 </p>
+
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
+
+### Selected Projects
+
+<table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/Gurmeta/K8s-Auditor">
+        <img src="./assets/projects/k8s-auditor.jpg" alt="K8s Auditor preview" width="100%" />
+      </a><br /><br />
+      <strong><a href="https://github.com/Gurmeta/K8s-Auditor">K8s Auditor</a></strong> &nbsp;&middot;&nbsp; <em>DevOps &amp; Security</em><br />
+      Client-side Kubernetes YAML security linter with 22 rules mapped to Pod Security Standards, CIS Benchmark, and NSA/CISA guides, a 0–100 score, and comment-preserving Auto-Fix.<br />
+      <sub>TypeScript · React · CodeMirror · Vite · Tailwind CSS 4</sub><br />
+      <a href="https://gurmeta.github.io/K8s-Auditor/">Live Demo</a> &nbsp;&middot;&nbsp; <a href="https://github.com/Gurmeta/K8s-Auditor">Source Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Gurmeta/task-tracker-api">
+        <img src="./assets/projects/task-tracker-api.svg" alt="Task Tracker API preview" width="100%" />
+      </a><br /><br />
+      <strong><a href="https://github.com/Gurmeta/task-tracker-api">Task Tracker API</a></strong> &nbsp;&middot;&nbsp; <em>Backend &amp; API</em><br />
+      REST API in C# and .NET 10 Minimal APIs with RFC 9457 Problem Details, EF Core + SQLite migrations, xUnit tests, hardened non-root Docker image on GHCR, and SHA-pinned GitHub Actions.<br /><br />
+      <sub>C# · .NET 10 · EF Core · SQLite · xUnit · Docker · GHCR</sub><br />
+      <a href="https://gurmeta.github.io/task-tracker-api/">Live Docs</a> &nbsp;&middot;&nbsp; <a href="https://github.com/Gurmeta/task-tracker-api">Source Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Gurmeta/AZ-VM-provisioning-and-website-hosting">
+        <img src="./assets/projects/az-vm-hosting.svg" alt="AZ VM Provisioning preview" width="100%" />
+      </a><br /><br />
+      <strong><a href="https://github.com/Gurmeta/AZ-VM-provisioning-and-website-hosting">AZ VM Provisioning &amp; Hosting</a></strong> &nbsp;&middot;&nbsp; <em>Cloud &amp; IaC</em><br />
+      Terraform infrastructure provisioning a hardened Ubuntu VM with Apache, AKS cluster (Azure CNI + Calico), and optional Application Gateway Ingress.<br /><br />
+      <sub>Terraform (HCL) · Azure · AKS · Kubernetes · Calico</sub><br />
+      <a href="https://github.com/Gurmeta/AZ-VM-provisioning-and-website-hosting">Source Code</a>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>Web &amp; multilingual projects</strong></summary>
+<br />
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Gurmeta/Diploma-Presentation-Website">
+        <img src="./assets/projects/diploma-presentation.svg" alt="Diploma Presentation Website preview" width="100%" />
+      </a><br /><br />
+      <strong><a href="https://github.com/Gurmeta/Diploma-Presentation-Website">Diploma Presentation Website</a></strong> &nbsp;&middot;&nbsp; <em>Cloud &amp; Web</em><br />
+      Interactive thesis presentation featuring a browser Terraform simulator, Azure cost calculator, and infrastructure charts.<br /><br />
+      <sub>TypeScript · React · Vite · Tailwind CSS · Terraform</sub><br />
+      <a href="https://gurmeta.github.io/Diploma-Presentation-Website/">Live Demo</a> &nbsp;&middot;&nbsp; <a href="https://github.com/Gurmeta/Diploma-Presentation-Website">Source Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Gurmeta/Chepan-Mountain">
+        <img src="./assets/projects/chepan-mountain.jpg" alt="Chepan Mountain preview" width="100%" />
+      </a><br /><br />
+      <strong><a href="https://github.com/Gurmeta/Chepan-Mountain">Chepan Mountain</a></strong> &nbsp;&middot;&nbsp; <em>Web &amp; Multilingual</em><br />
+      Interactive field guide with GPX trail downloads, elevation profiles, Leaflet map, 360° summit compass, and 4 languages including right-to-left Hebrew.<br /><br />
+      <sub>TypeScript · React 19 · Vite · Leaflet · Tailwind CSS 4</sub><br />
+      <a href="https://gurmeta.github.io/Chepan-Mountain/">Live Site</a> &nbsp;&middot;&nbsp; <a href="https://github.com/Gurmeta/Chepan-Mountain">Source Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Gurmeta/Kotenovtsi">
+        <img src="./assets/projects/kotenovtsi.jpg" alt="Kotenovtsi preview" width="100%" />
+      </a><br /><br />
+      <strong><a href="https://github.com/Gurmeta/Kotenovtsi">Kotenovtsi Website</a></strong> &nbsp;&middot;&nbsp; <em>Web &amp; Multilingual</em><br />
+      Multilingual interactive site featuring scroll-zoom maps, trails, landmarks, and history across 4 languages including right-to-left Hebrew.<br /><br />
+      <sub>React 19 · Vite · React Router · Framer Motion · Leaflet</sub><br />
+      <a href="https://gurmeta.github.io/Kotenovtsi/">Live Site</a> &nbsp;&middot;&nbsp; <a href="https://github.com/Gurmeta/Kotenovtsi">Source Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Gurmeta/dragoman-marsh">
+        <img src="./assets/projects/dragoman-marsh.jpg" alt="Dragoman Marsh preview" width="100%" />
+      </a><br /><br />
+      <strong><a href="https://github.com/Gurmeta/dragoman-marsh">Dragoman Marsh</a></strong> &nbsp;&middot;&nbsp; <em>Web &amp; Multilingual</em><br />
+      Interactive wetland guide with bird and flora galleries, video backgrounds, and visitor info in 4 languages.<br /><br />
+      <sub>TypeScript · React 19 · Vite · Motion · Tailwind CSS 4</sub><br />
+      <a href="https://gurmeta.github.io/dragoman-marsh/">Live Site</a> &nbsp;&middot;&nbsp; <a href="https://github.com/Gurmeta/dragoman-marsh">Source Code</a>
+    </td>
+  </tr>
+</table>
+
+</details>
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
@@ -107,88 +198,9 @@
 | **DevOps &amp; IaC** | Terraform · Docker · Kubernetes · Ansible · Git · GitLab CI/CD · GitHub Actions · Azure DevOps · Jenkins |
 | **Data &amp; Monitoring** | Grafana · MySQL · Microsoft SQL Server · SQLite · DNS &amp; Networking |
 | **Web &amp; Frontend** | TypeScript · React 19 · Next.js · Vite · Tailwind CSS · Motion · i18next (incl. RTL) · Leaflet |
+| **AI-assisted Development** | GitHub Copilot · Claude Code |
 
 </details>
-
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</p>
-
-### Selected Projects
-
-<table>
-  <tr>
-    <td colspan="2" valign="top">
-      <a href="https://github.com/Gurmeta/K8s-Auditor">
-        <img src="./assets/projects/k8s-auditor.jpg" alt="K8s Auditor preview" width="100%" />
-      </a><br /><br />
-      <strong><a href="https://github.com/Gurmeta/K8s-Auditor">K8s Auditor</a></strong> &nbsp;&middot;&nbsp; <em>DevOps &amp; Security</em><br />
-      Client-side Kubernetes YAML security linter with 22 rules mapped to Pod Security Standards, CIS Benchmark, and NSA/CISA guides, a 0–100 score, and comment-preserving Auto-Fix.<br />
-      <sub>TypeScript · React · CodeMirror · Vite · Tailwind CSS 4</sub><br />
-      <a href="https://gurmeta.github.io/K8s-Auditor/">Live Demo</a> &nbsp;&middot;&nbsp; <a href="https://github.com/Gurmeta/K8s-Auditor">Source Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Gurmeta/task-tracker-api">
-        <img src="./assets/projects/task-tracker-api.svg" alt="Task Tracker API preview" width="100%" />
-      </a><br /><br />
-      <strong><a href="https://github.com/Gurmeta/task-tracker-api">Task Tracker API</a></strong> &nbsp;&middot;&nbsp; <em>Backend &amp; API</em><br />
-      REST API in C# and .NET 10 Minimal APIs with RFC 9457 Problem Details, EF Core + SQLite migrations, xUnit tests, hardened non-root Docker image on GHCR, and SHA-pinned GitHub Actions.<br /><br />
-      <sub>C# · .NET 10 · EF Core · SQLite · xUnit · Docker · GHCR</sub><br />
-      <a href="https://gurmeta.github.io/task-tracker-api/">Live Docs</a> &nbsp;&middot;&nbsp; <a href="https://github.com/Gurmeta/task-tracker-api">Source Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Gurmeta/AZ-VM-provisioning-and-website-hosting">
-        <img src="./assets/projects/az-vm-hosting.svg" alt="AZ VM Provisioning preview" width="100%" />
-      </a><br /><br />
-      <strong><a href="https://github.com/Gurmeta/AZ-VM-provisioning-and-website-hosting">AZ VM Provisioning &amp; Hosting</a></strong> &nbsp;&middot;&nbsp; <em>Cloud &amp; IaC</em><br />
-      Terraform infrastructure provisioning a hardened Ubuntu VM with Apache, AKS cluster (Azure CNI + Calico), and optional Application Gateway Ingress.<br /><br />
-      <sub>Terraform (HCL) · Azure · AKS · Kubernetes · Calico</sub><br />
-      <a href="https://github.com/Gurmeta/AZ-VM-provisioning-and-website-hosting">Source Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Gurmeta/Diploma-Presentation-Website">
-        <img src="./assets/projects/diploma-presentation.svg" alt="Diploma Presentation Website preview" width="100%" />
-      </a><br /><br />
-      <strong><a href="https://github.com/Gurmeta/Diploma-Presentation-Website">Diploma Presentation Website</a></strong> &nbsp;&middot;&nbsp; <em>Cloud &amp; Web</em><br />
-      Interactive thesis presentation featuring a browser Terraform simulator, Azure cost calculator, and infrastructure charts.<br /><br />
-      <sub>TypeScript · React · Vite · Tailwind CSS · Terraform</sub><br />
-      <a href="https://gurmeta.github.io/Diploma-Presentation-Website/">Live Demo</a> &nbsp;&middot;&nbsp; <a href="https://github.com/Gurmeta/Diploma-Presentation-Website">Source Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Gurmeta/Chepan-Mountain">
-        <img src="./assets/projects/chepan-mountain.jpg" alt="Chepan Mountain preview" width="100%" />
-      </a><br /><br />
-      <strong><a href="https://github.com/Gurmeta/Chepan-Mountain">Chepan Mountain</a></strong> &nbsp;&middot;&nbsp; <em>Web &amp; Multilingual</em><br />
-      Interactive field guide with GPX trail downloads, elevation profiles, Leaflet map, 360° summit compass, and 4 languages including right-to-left Hebrew.<br /><br />
-      <sub>TypeScript · React 19 · Vite · Leaflet · Tailwind CSS 4</sub><br />
-      <a href="https://gurmeta.github.io/Chepan-Mountain/">Live Site</a> &nbsp;&middot;&nbsp; <a href="https://github.com/Gurmeta/Chepan-Mountain">Source Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Gurmeta/Kotenovtsi">
-        <img src="./assets/projects/kotenovtsi.jpg" alt="Kotenovtsi preview" width="100%" />
-      </a><br /><br />
-      <strong><a href="https://github.com/Gurmeta/Kotenovtsi">Kotenovtsi Website</a></strong> &nbsp;&middot;&nbsp; <em>Web &amp; Multilingual</em><br />
-      Multilingual interactive site featuring scroll-zoom maps, trails, landmarks, and history across 4 languages including right-to-left Hebrew.<br /><br />
-      <sub>React 19 · Vite · React Router · Framer Motion · Leaflet</sub><br />
-      <a href="https://gurmeta.github.io/Kotenovtsi/">Live Site</a> &nbsp;&middot;&nbsp; <a href="https://github.com/Gurmeta/Kotenovtsi">Source Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Gurmeta/dragoman-marsh">
-        <img src="./assets/projects/dragoman-marsh.jpg" alt="Dragoman Marsh preview" width="100%" />
-      </a><br /><br />
-      <strong><a href="https://github.com/Gurmeta/dragoman-marsh">Dragoman Marsh</a></strong> &nbsp;&middot;&nbsp; <em>Web &amp; Multilingual</em><br />
-      Interactive wetland guide with bird and flora galleries, video backgrounds, and visitor info in 4 languages.<br /><br />
-      <sub>TypeScript · React 19 · Vite · Motion · Tailwind CSS 4</sub><br />
-      <a href="https://gurmeta.github.io/dragoman-marsh/">Live Site</a> &nbsp;&middot;&nbsp; <a href="https://github.com/Gurmeta/dragoman-marsh">Source Code</a>
-    </td>
-  </tr>
-</table>
 
 <p align="center">
   <img src="./assets/vaio-footer-final.jpg" alt="Georgi Stefanov — github.com/Gurmeta" width="100%" />

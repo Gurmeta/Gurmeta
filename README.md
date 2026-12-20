@@ -25,7 +25,7 @@
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/Gurmeta/K8s-Auditor">
         <img src="./assets/projects/k8s-auditor.jpg" alt="K8s Auditor preview" width="100%" />
       </a><br /><br />
@@ -34,16 +34,25 @@
       <sub>TypeScript · React · CodeMirror · Vite · Tailwind CSS 4</sub><br />
       <a href="https://gurmeta.github.io/K8s-Auditor/">Live Demo</a> &nbsp;&middot;&nbsp; <a href="https://github.com/Gurmeta/K8s-Auditor">Source Code</a>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Gurmeta/Diploma-Presentation-Website">
+        <img src="./assets/projects/diploma-presentation.jpg" alt="Diploma Presentation Website preview" width="100%" />
+      </a><br /><br />
+      <strong><a href="https://github.com/Gurmeta/Diploma-Presentation-Website">Diploma Presentation Website</a></strong> &nbsp;&middot;&nbsp; <em>Cloud &amp; Web</em><br />
+      Interactive presentation of my bachelor’s thesis on Azure and Terraform (BG/EN): a browser Terraform simulator, clickable architecture diagram, drift demo and cost calculator. Graded Excellent 6.<br /><br />
+      <sub>TypeScript · React · Vite · Tailwind CSS · Terraform</sub><br />
+      <a href="https://gurmeta.github.io/Diploma-Presentation-Website/">Live Demo</a> &nbsp;&middot;&nbsp; <a href="https://github.com/Gurmeta/Diploma-Presentation-Website">Source Code</a>
+    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Gurmeta/task-tracker-api">
-        <img src="./assets/projects/task-tracker-api.svg" alt="Task Tracker API preview" width="100%" />
+        <img src="./assets/projects/task-tracker-api.jpg" alt="Task Tracker API preview" width="100%" />
       </a><br /><br />
       <strong><a href="https://github.com/Gurmeta/task-tracker-api">Task Tracker API</a></strong> &nbsp;&middot;&nbsp; <em>Backend &amp; API</em><br />
-      REST API in C# and .NET 10 Minimal APIs with RFC 9457 Problem Details, EF Core + SQLite migrations, xUnit tests, hardened non-root Docker image on GHCR, and SHA-pinned GitHub Actions.<br /><br />
-      <sub>C# · .NET 10 · EF Core · SQLite · xUnit · Docker · GHCR</sub><br />
-      <a href="https://gurmeta.github.io/task-tracker-api/">Live Docs</a> &nbsp;&middot;&nbsp; <a href="https://github.com/Gurmeta/task-tracker-api">Source Code</a>
+      Task management REST API with its own web console, in C# and .NET 10: accounts with private tasks, signed webhooks, ETag concurrency, idempotent writes, change history, Prometheus metrics and a non-root Docker image on GHCR.<br /><br />
+      <sub>C# · .NET 10 · EF Core · SQLite · Prometheus · OpenAPI · Docker · GHCR</sub><br />
+      <a href="https://gurmeta.github.io/task-tracker-api/demo/">Live Demo</a> &nbsp;&middot;&nbsp; <a href="https://gurmeta.github.io/task-tracker-api/">Project Site</a> &nbsp;&middot;&nbsp; <a href="https://github.com/Gurmeta/task-tracker-api">Source Code</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Gurmeta/AZ-VM-provisioning-and-website-hosting">
@@ -63,16 +72,7 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Gurmeta/Diploma-Presentation-Website">
-        <img src="./assets/projects/diploma-presentation.svg" alt="Diploma Presentation Website preview" width="100%" />
-      </a><br /><br />
-      <strong><a href="https://github.com/Gurmeta/Diploma-Presentation-Website">Diploma Presentation Website</a></strong> &nbsp;&middot;&nbsp; <em>Cloud &amp; Web</em><br />
-      Interactive thesis presentation featuring a browser Terraform simulator, Azure cost calculator, and infrastructure charts.<br /><br />
-      <sub>TypeScript · React · Vite · Tailwind CSS · Terraform</sub><br />
-      <a href="https://gurmeta.github.io/Diploma-Presentation-Website/">Live Demo</a> &nbsp;&middot;&nbsp; <a href="https://github.com/Gurmeta/Diploma-Presentation-Website">Source Code</a>
-    </td>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <a href="https://github.com/Gurmeta/Chepan-Mountain">
         <img src="./assets/projects/chepan-mountain.jpg" alt="Chepan Mountain preview" width="100%" />
       </a><br /><br />
